@@ -1,6 +1,9 @@
 {
-  "name": "deep-research",
+  "name": "@iflow-mcp/ssdeanx-deep-research",
   "version": "1.0.1",
+  "bin": {
+    "iflow-mcp-ssdeanx-deep-research": "tsx src/mastra/mcp/server.ts"
+  },
   "main": "index.js",
   "scripts": {
     "dev": "mastra dev --dir src/mastra",
